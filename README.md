@@ -29,6 +29,10 @@ It was made as the hardware project for the CSE331 microcontroller course by Gro
 
 ## Pin connections
 
+![GreenBuddy pin diagram showing each part wired to the STM32 board](docs/images/pin-diagram.svg)
+
+The diagram assumes a "Blue Pill" board. The signal pins come from the code, and the power connections are recommendations.
+
 | Part | Signal | STM32 pin |
 |---|---|---|
 | OLED | SCL | PB6 |
