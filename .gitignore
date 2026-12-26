@@ -1,0 +1,20 @@
+# Keil build output (created again by Rebuild)
+GreenBuddy/MDK-ARM/greenbuddy/
+
+# Keil per-user window layout
+*.uvguix.*
+
+# CMSIS parts this project does not use
+GreenBuddy/Drivers/CMSIS/Core/
+GreenBuddy/Drivers/CMSIS/Core_A/
+GreenBuddy/Drivers/CMSIS/DSP/
+GreenBuddy/Drivers/CMSIS/Lib/
+GreenBuddy/Drivers/CMSIS/NN/
+GreenBuddy/Drivers/CMSIS/RTOS/
+GreenBuddy/Drivers/CMSIS/RTOS2/
+GreenBuddy/Drivers/CMSIS/docs/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
